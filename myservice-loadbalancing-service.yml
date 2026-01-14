@@ -11,5 +11,5 @@ spec:
       protocol: TCP
       targetPort: 8080
   selector:
-    app: myservice
+    app: myservice-yaml
   type: LoadBalancer
